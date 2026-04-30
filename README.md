@@ -1,14 +1,14 @@
 # Customer Segmentation System
 ### Using K-Means Clustering on RFM Data
 
-> **Internship Project | Intrainz AI Internship**
+> **Internship Project**
 > **Author: R Pranav**
 
 ---
 
 ## What This Project Does
 
-This project builds an end-to-end **Customer Segmentation System** using unsupervised machine learning (K-Means Clustering). It takes raw customer transaction data, engineers RFM (Recency, Frequency, Monetary) features, and clusters customers into distinct behavioral segments — producing actionable business insights for each group.
+This project builds an end-to-end **Customer Segmentation System** using unsupervised machine learning (K-Means Clustering). It takes raw customer transaction data, engineers RFM (Recency, Frequency, Monetary) features, and clusters customers into distinct behavioral segments producing actionable business insights for each group.
 
 ---
 
@@ -18,7 +18,7 @@ This project builds an end-to-end **Customer Segmentation System** using unsuper
 customer-segmentation/
 │
 ├── data/
-│   └── (place your dataset here — see Dataset section below)
+│   └── (place your dataset here see Dataset section below)
 │
 ├── outputs/
 │   └── (auto-generated: plots, segmented CSV)
@@ -38,11 +38,9 @@ customer-segmentation/
 
 ## Dataset
 
-This project uses the **UCI Online Retail Dataset** — publicly available at:
+This project uses the **UCI Online Retail Dataset** publicly available at:
 - Kaggle: https://www.kaggle.com/datasets/vijayuv/onlineretail
 - UCI ML Repository: https://archive.ics.uci.edu/ml/datasets/Online+Retail
-
-Download `Online Retail.xlsx` and place it inside the `data/` folder.
 
 ---
 
